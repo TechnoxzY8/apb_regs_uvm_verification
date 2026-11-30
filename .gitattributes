@@ -1,0 +1,2 @@
+# keep LF so scripts run in the Linux VM
+* text=auto eol=lf

@@ -1,0 +1,13 @@
+# simulation outputs
+sim/simv
+sim/simv.daidir/
+sim/simv.vdb/
+sim/csrc/
+sim/urgReport/
+sim/logs/
+sim/verdiLog/
+sim/novas*
+sim/*.log
+sim/*.fsdb
+sim/*.key
+sim/*.h
